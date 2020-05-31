@@ -43,3 +43,4 @@
         + [user-services](./user-services)
         + [vifm](./vifm)
         + [weather-polybar-module](./weather-polybar-module)
+        + [webkit2-greeter](./webkit2-greeter)
