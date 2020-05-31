@@ -44,3 +44,4 @@
         + [vifm](./vifm)
         + [weather-polybar-module](./weather-polybar-module)
         + [webkit2-greeter](./webkit2-greeter)
+        + [win10-fonts](./win10-fonts)
