@@ -26,3 +26,4 @@
         + [luks-encryption-tpm](./luks-encryption-tpm)
         + [on-monitor-change](./on-monitor-change)
         + [openvpn-expressvpn](./openvpn-expressvpn)
+        + [physlock](./physlock)
