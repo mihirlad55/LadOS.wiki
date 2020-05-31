@@ -24,3 +24,4 @@
         + [hp-printer](./hp-printer)
         + [huion](./huion)
         + [luks-encryption-tpm](./luks-encryption-tpm)
+        + [on-monitor-change](./on-monitor-change)
