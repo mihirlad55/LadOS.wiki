@@ -6,7 +6,7 @@
         + [dracut](./dracut)
         + [sudoers](./sudoers)
         + [enable-community-pacman](./enable-community-pacman)
-        + [yay](./yay.md)
+        + [yay](./yay)
         + [rEFInd-minimal-black](./rEFInd-minimal-black)
         + [dwm](./dwm)
         + [st](./st)
