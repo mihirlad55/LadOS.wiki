@@ -27,3 +27,4 @@
         + [on-monitor-change](./on-monitor-change)
         + [openvpn-expressvpn](./openvpn-expressvpn)
         + [physlock](./physlock)
+        + [plymouth](./plymouth)
