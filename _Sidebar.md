@@ -10,4 +10,5 @@
         + [rEFInd-minimal-black](./rEFInd-minimal-black)
         + [dwm](./dwm)
         + [st](./st)
+        + [crontab](./crontab)
     * Optional
