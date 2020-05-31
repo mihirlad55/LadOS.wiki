@@ -40,3 +40,4 @@
         + [ssh-keys](./ssh-keys)
         + [steam](./steam)
         + [systemd-boot](./systemd-boot)
+        + [user-services](./user-services)
