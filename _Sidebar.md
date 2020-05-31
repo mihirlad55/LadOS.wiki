@@ -3,10 +3,10 @@
     * [Configuration](./Install-Configuration)
 - Features
     * Required
-        + [dracut](./Dracut)
-        + [sudoers](./Sudoers)
-        + [enable-community-pacman](./Enable-Community-Pacman)
-        + [yay](./Yay.md)
+        + [dracut](./dracut)
+        + [sudoers](./sudoers)
+        + [enable-community-pacman](./enable-community-pacman)
+        + [yay](./yay.md)
         + [rEFInd-minimal-black](./rEFInd-minimal-black)
         + [dwm](./dwm)
         + [st](./st)
