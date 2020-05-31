@@ -4,4 +4,5 @@
 - Features
     * Required
         + [Dracut](./Dracut)
+        + [Sudoers](./Sudoers)
     * Optional
