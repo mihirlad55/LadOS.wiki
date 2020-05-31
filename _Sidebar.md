@@ -5,4 +5,5 @@
     * Required
         + [Dracut](./Dracut)
         + [Sudoers](./Sudoers)
+        + [Enable Community Pacman](./Enable-Community-Pacman)
     * Optional
