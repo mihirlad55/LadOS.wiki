@@ -8,4 +8,5 @@
         + [enable-community-pacman](./Enable-Community-Pacman)
         + [yay](./Yay.md)
         + [rEFInd-minimal-black](./rEFInd-minimal-black)
+        + [dwm](./dwm)
     * Optional
