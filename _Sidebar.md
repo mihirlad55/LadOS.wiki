@@ -35,3 +35,4 @@
         + [restic-b2](./restic-b2)
         + [secure-boot-custom](./secure-boot-custom)
         + [secure-boot-preloader](./secure-boot-preloader)
+        + [secure-boot-shim](./secure-boot-shim)
