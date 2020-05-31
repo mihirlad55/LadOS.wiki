@@ -28,3 +28,4 @@
         + [openvpn-expressvpn](./openvpn-expressvpn)
         + [physlock](./physlock)
         + [plymouth](./plymouth)
+        + [power-desktop-options](./power-desktop-options)
