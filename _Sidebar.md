@@ -17,3 +17,4 @@
         + [configure-backlight](./configure-backlight)
         + [configure-touchpad](./configure-touchpad)
         + [corsiar-headset](./corsair-headset)
+        + [doom-emacs](./doom-emacs)
