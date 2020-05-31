@@ -11,4 +11,5 @@
         + [dwm](./dwm)
         + [st](./st)
         + [crontab](./crontab)
+        + [dotfiles](./dotfiles)
     * Optional
