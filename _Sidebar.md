@@ -39,3 +39,4 @@
         + [setup-gpu-passthrough](./setup-gpu-passthrough)
         + [ssh-keys](./ssh-keys)
         + [steam](./steam)
+        + [systemd-boot](./systemd-boot)
