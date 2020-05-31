@@ -14,3 +14,4 @@
         + [dotfiles](./dotfiles)
     * Optional
         + [auto-mirror-rank](./auto-mirror-rank)
+        + [configure-backlight](./configure-backlight)
