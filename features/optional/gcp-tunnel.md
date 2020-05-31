@@ -53,3 +53,6 @@ The `PRIVATE_KEY_PATH` is the path to the private SSH key whose corresponding
 public key is authorized to SSH into the instance as `REMOTE_USERNAME`.
 
 [gcp-tunnel.env.sample](https://github.com/mihirlad55/LadOS/blob/master/conf/gcp-tunnel/gcp-tunnel.env.sample)
+
+If either of these values are not specified, you will be prompted for the values
+during the feature install.
