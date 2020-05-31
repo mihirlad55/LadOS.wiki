@@ -9,4 +9,5 @@
         + [yay](./Yay.md)
         + [rEFInd-minimal-black](./rEFInd-minimal-black)
         + [dwm](./dwm)
+        + [st](./st)
     * Optional
