@@ -38,3 +38,4 @@
         + [secure-boot-shim](./secure-boot-shim)
         + [setup-gpu-passthrough](./setup-gpu-passthrough)
         + [ssh-keys](./ssh-keys)
+        + [steam](./steam)
