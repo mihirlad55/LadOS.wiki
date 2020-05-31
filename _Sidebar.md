@@ -33,3 +33,4 @@
         + [recovery-mode](./recovery-mode)
         + [redshift](./redshift)
         + [restic-b2](./restic-b2)
+        + [secure-boot-custom](./secure-boot-custom)
