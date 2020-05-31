@@ -22,3 +22,4 @@
         + [gogh](./gogh)
         + [gtk-greeter](./gtk-greeter)
         + [hp-printer](./hp-printer)
+        + [huion](./huion)
