@@ -19,3 +19,4 @@
         + [corsiar-headset](./corsair-headset)
         + [doom-emacs](./doom-emacs)
         + [gcp-tunnel](./gcp-tunnel)
+        + [gogh](./gogh)
