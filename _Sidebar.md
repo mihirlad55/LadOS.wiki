@@ -21,3 +21,4 @@
         + [gcp-tunnel](./gcp-tunnel)
         + [gogh](./gogh)
         + [gtk-greeter](./gtk-greeter)
+        + [hp-printer](./hp-printer)
