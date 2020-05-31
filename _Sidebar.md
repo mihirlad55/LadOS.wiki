@@ -18,3 +18,4 @@
         + [configure-touchpad](./configure-touchpad)
         + [corsiar-headset](./corsair-headset)
         + [doom-emacs](./doom-emacs)
+        + [gcp-tunnel](./gcp-tunnel)
