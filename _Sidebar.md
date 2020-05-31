@@ -42,3 +42,4 @@
         + [systemd-boot](./systemd-boot)
         + [user-services](./user-services)
         + [vifm](./vifm)
+        + [weather-polybar-module](./weather-polybar-module)
