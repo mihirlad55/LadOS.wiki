@@ -36,3 +36,4 @@
         + [secure-boot-custom](./secure-boot-custom)
         + [secure-boot-preloader](./secure-boot-preloader)
         + [secure-boot-shim](./secure-boot-shim)
+        + [setup-gpu-passthrough](./setup-gpu-passthrough)
