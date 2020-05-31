@@ -41,3 +41,4 @@
         + [steam](./steam)
         + [systemd-boot](./systemd-boot)
         + [user-services](./user-services)
+        + [vifm](./vifm)
