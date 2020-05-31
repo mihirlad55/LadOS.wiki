@@ -17,3 +17,6 @@ CONF_FULL_NAME="John Doe"
 CONF_EMAIL="johndoe@gmail.com"
 CONF_EDITOR="nvim"
 ```
+
+If any of these values are not set in `conf.sh`, you will be prompted to enter
+this information during the feature install.
