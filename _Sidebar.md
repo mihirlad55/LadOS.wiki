@@ -7,4 +7,5 @@
         + [Sudoers](./Sudoers)
         + [Enable Community Pacman](./Enable-Community-Pacman)
         + [Yay](./Yay.md)
+        + [rEFInd-minimal-black](./rEFInd-minimal-black)
     * Optional
