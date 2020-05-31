@@ -13,3 +13,4 @@
         + [crontab](./crontab)
         + [dotfiles](./dotfiles)
     * Optional
+        + [auto-mirror-rank](./auto-mirror-rank)
