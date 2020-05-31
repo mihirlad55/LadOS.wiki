@@ -31,3 +31,4 @@
         + [power-desktop-options](./power-desktop-options)
         + [powertop](./powertop)
         + [recovery-mode](./recovery-mode)
+        + [redshift](./redshift)
