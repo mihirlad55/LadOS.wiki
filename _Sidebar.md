@@ -32,3 +32,4 @@
         + [powertop](./powertop)
         + [recovery-mode](./recovery-mode)
         + [redshift](./redshift)
+        + [restic-b2](./restic-b2)
