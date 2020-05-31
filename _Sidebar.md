@@ -20,3 +20,4 @@
         + [doom-emacs](./doom-emacs)
         + [gcp-tunnel](./gcp-tunnel)
         + [gogh](./gogh)
+        + [gtk-greeter](./gtk-greeter)
