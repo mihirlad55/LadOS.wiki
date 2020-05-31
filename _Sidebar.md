@@ -30,3 +30,4 @@
         + [plymouth](./plymouth)
         + [power-desktop-options](./power-desktop-options)
         + [powertop](./powertop)
+        + [recovery-mode](./recovery-mode)
