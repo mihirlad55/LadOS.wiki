@@ -23,3 +23,4 @@
         + [gtk-greeter](./gtk-greeter)
         + [hp-printer](./hp-printer)
         + [huion](./huion)
+        + [luks-encryption-tpm](./luks-encryption-tpm)
