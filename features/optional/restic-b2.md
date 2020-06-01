@@ -57,6 +57,13 @@ for them during the feature installation.
 
 [constants.sh](https://github.com/mihirlad55/LadOS/blob/master/conf/restic-b2/constants.sh)
 
+In addition, the `conf/restic-b2/excludes.txt` and `conf/restic-b2/includes.txt`
+can be edited to add/remove any paths to include/ignore when backing up.
+
+[excludes.txt](https://github.com/mihirlad55/LadOS/blob/master/conf/restic-b2/excludes.txt)
+
+[includes.txt](https://github.com/mihirlad55/LadOS/blob/master/conf/restic-b2/includes.txt)
+
 
 ## Online Resources
 https://help.backblaze.com/hc/en-us/articles/115002880514-How-to-configure-Backblaze-B2-with-Restic-on-Linux
