@@ -3,7 +3,7 @@
     * [Configuration](./Install-Configuration)
     * [Build LadOS ISO](./Build-ISO)
     * [Install](./Install)
-- Features
+- [Features](./Features)
     * Required
         + [dracut](./dracut)
         + [sudoers](./sudoers)
