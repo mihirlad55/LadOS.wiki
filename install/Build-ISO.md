@@ -6,6 +6,9 @@ The first method requires an existing Arch Linux installation.
 The second method can theoretically be done on any linux system (not tested on
 other systems) as long as you have the equivalent packages.
 
+The following packages are required to build the ISO:
+`squashfs-tools libisoburn dosfstools lynx syslinux`
+
 The `make-iso.sh` script in the `build/` directory of the repo will be used for
 both methods.
 
