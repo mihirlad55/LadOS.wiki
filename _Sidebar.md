@@ -1,6 +1,8 @@
 - [Home](./Home)
 - Install
     * [Configuration](./Install-Configuration)
+    * [Build LadOS ISO](./Build-ISO)
+    * [Install](./Install)
 - Features
     * Required
         + [dracut](./dracut)
