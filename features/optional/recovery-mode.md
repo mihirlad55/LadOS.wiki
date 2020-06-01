@@ -14,11 +14,7 @@ boot into EFI Shell V1 or EFI Shell V2.
 
 
 ## Configuration
-To install this feature, the recovery mode must have been built using the
-make-iso.sh script and included in the LadOS iso when installing the OS.
-
-An alternative way to build the recovery mode feature is to run the `build.sh`
-script in the `build/recovery` folder and copy the
-`build/recovery/work/iso/recovery` folder into `conf/recovery-mode/` folder.
-
-TODO: add an option to the make-iso script to build just recovery mode.
+To install this feature, the recovery mode files have to be generated. 
+If they are not already built and in the `conf/recovery-mode/recovery` folder,
+they can be built by navigating to the `build/` folder and running
+`./make-iso.sh make_recovery`.
