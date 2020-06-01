@@ -24,7 +24,6 @@ PEM-encoded Key Exchange Key Private Key: `conf/secure-boot-custom/KEK/KEK.key`
 PEM-encoded Key Exchange Key Public Certificate: `conf/secure-boot-custom/KEK/KEK.crt`
 PEM-encoded Database Key Private Key: `conf/secure-boot-custom/db/db.key`
 PEM-encoded Database Key Public Certificate: `conf/secure-boot-custom/db/db.crt`
-GUID Plain Text File: `conf/secure-boot-custom/GUID.txt`
 
 If you do not have existing keys, new ones will be generated for you.
 
