@@ -25,7 +25,6 @@ directory. This configuration will be copied to the ISO.
 
 3. Run the make-iso.sh script and follow any on-screen prompts
 
-    You can run this script interactively:
     ```
     $ ./make-iso.sh interactive
     -----Make ISO-----
@@ -90,7 +89,6 @@ You can image your USB with the newly built image using the following steps.
 
 2. Run the make-iso.sh script
 
-    You can run this script interactively:
     ```
     $ ./make-iso.sh interactive
     -----Make ISO-----
