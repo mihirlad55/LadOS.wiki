@@ -3,6 +3,8 @@ This feature installs `wpa_supplicant` and `dhcpcd` along with existing user
 configuration for a network card.
 It also enables systemd services to start both `wpa_supplicant` and `dhcpcd` on
 boot and connect to a network found in the configuration file.
+Additionally, it adds a wpa-cli-notify script and systemd service notifies the
+logged in user when a connection is established or lost.
 
 
 ## Configuration
