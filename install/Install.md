@@ -8,6 +8,27 @@ image
 - Boot an archiso and mount another device with LadOS on it
 
 
+## Pre-Install
+Before you start the LadOS install, make sure you partition your disks and mount
+your partitions accordingly on `/mnt`.
+Due to the many different ways of partitioning, this is left to the user to do
+on their own before starting the install.
+
+LadOS supports LUKS encrypted partitions and will automatically generate the
+crypttab file if LUKS partitions are detected.
+If you choose to encrypt your partitions, do so before starting the LadOS
+install.
+
+For more instructions on partitioning, check out the Arch Linux Installation
+Guide [page](https://wiki.archlinux.org/index.php/installation_guide#Partition_the_disks).
+
+Note that LadOS does not support swap partitions as there is not much of a
+[performance advantage](https://wiki.archlinux.org/index.php/swap#Swap_space).
+Also swap partitions don't work well with LUKS partitions.
+LadOS will create a swapfile during the installation process (the size of your
+RAM).
+
+
 ## Using a LadOS ISO Image
 1. Navigate to LadOS
     
