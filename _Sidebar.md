@@ -1,5 +1,5 @@
 - [Home](./Home)
-- Install
+- Installing LadOS
     * [Configuration](./Install-Configuration)
     * [Build LadOS ISO](./Build-ISO)
     * [Install](./Install)
