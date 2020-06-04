@@ -72,6 +72,8 @@ and restarts polybar on connecting new displays
 ExpressVPN account)
 - **physlock**: Sets up a physlock service to prevent TTY switching
 - **plymouth**: Installs plymouth with deus\_ex boot animation (credits to
+- **polybar-pacman-hooks**: Installs a pacman hook to refresh polybar after
+package upgrades.
 [adi1090x](https://github.com/adi1090x))
 - **power-desktop-options**: Installs desktop files that execute power options
 such as poweroff, reboot, etc.

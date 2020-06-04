@@ -30,6 +30,7 @@
         + [openvpn-expressvpn](./openvpn-expressvpn)
         + [physlock](./physlock)
         + [plymouth](./plymouth)
+        + [polybar-pacman-hooks](./polybar-pacman-hooks)
         + [power-desktop-options](./power-desktop-options)
         + [powertop](./powertop)
         + [recovery-mode](./recovery-mode)
