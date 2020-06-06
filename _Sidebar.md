@@ -20,6 +20,7 @@
         + [configure-touchpad](./configure-touchpad)
         + [corsiar-headset](./corsair-headset)
         + [doom-emacs](./doom-emacs)
+        + [ferdi-darkmode](./ferdi-darkmode)
         + [gcp-tunnel](./gcp-tunnel)
         + [gogh](./gogh)
         + [gtk-greeter](./gtk-greeter)

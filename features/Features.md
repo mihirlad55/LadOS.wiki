@@ -55,6 +55,8 @@ natural scrolling, and an lrm button map.
 - **corsair-headset**: Corsair headset X11 config file to fix buggy behavior
 (https://www.c0urier.net/2016/corsair-gaming-void-usb-rgb-linux-fun)
 - **doom-emacs**: Installs doom emacs
+- **ferdi-darkmode**: Installs dark mode themes for Google Calendar, Facebook
+Messenger, WhatsApp, and Trello
 - **gcp-tunnel**: Sets up remote port forwarding using SSH with a Google Cloud
 Platform Compute instance which enables SSH over the Internet through the
 GCP instance no matter what network the computer is connected to.
