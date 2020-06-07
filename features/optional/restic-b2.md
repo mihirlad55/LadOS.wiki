@@ -2,7 +2,7 @@
 This feature installs backup scripts and set ups systemd services which
 automatically backup your home directory, etc, and the root directory every
 day to a B2 Cloud Storage bucket using restic.
-Part of the feature includes a prune script and service which cleans up the
+Part of the feature includes a clean script and service which cleans up the
 backup weekly.
 All of the backup executables and secrets are stored in the /root directory
 for security.
@@ -21,22 +21,23 @@ Here's a sample configuration:
 
 # Edit this file and rename to constants.sh
 
-if [[ -z "$RESTIC_B2_ENV_" ]]; then
-    RESTIC_B2_ENV_=1
+if [[ -z "$CONSTANTS_SH_" ]]; then
+    CONSTANTS_SH_=1
 
-    NOTIFY_USER="johndoe225"
+    NOTIFY_USER='johndoe255'
     O_OPTIONS="-o b2.connections=5"
 
-    export B2_KEY_NAME="b2-laptop-key"
-    export B2_BUCKET="johns-laptop"
-
-    export B2_ACCOUNT_ID="2djwdwad2e2dj2adad"
-    export B2_ACCOUNT_KEY="wadwad2dawdd"
-    export RESTIC_PASSWORD="wdadawft2fafa2f"
-
-    B2_DIR="laptop-backup"
+    export B2_BUCKET='johnsbucket'
+    export B2_KEY_NAME='johnskey'
+    # Same as B2_KEY_ID
+    export B2_ACCOUNT_ID='wdawdlj2e1312312kl'
+    export B2_ACCOUNT_KEY='adawdawdjlawjdlawjdj2l4j'
+    B2_DIR=""
     export B2_PATH="b2:${B2_BUCKET}/${B2_DIR}"
+
     export RESTIC_REPOSITORY="b2:${B2_BUCKET}"
+    export RESTIC_PASSWORD='johnsstrongpassword'
+    export RESTIC_CACHE_DIR="/root/.cache"
 
     export DISPLAY=:0
 fi
