@@ -12,7 +12,7 @@ is loaded to fix any visual gitches caused by compton.
 - **polybar.service**: Starts polybar for each monitor as a service on boot
 - **redshift.service**: Starts redshift as a service on boot
 - **startup-application@.service**: Template service for starting arbitrary
-programs on boot. The installation starts slack, franz, and mailspring on boot
+programs on boot. The installation starts slack, ferdi, and mailspring on boot
 using this service.
 - **startup.service**: Executes commands in $HOME/.startup file on login
 - **suckless-notify.service**: Sends a notification if either my patched version
