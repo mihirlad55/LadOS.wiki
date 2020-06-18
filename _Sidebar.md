@@ -13,6 +13,7 @@
         + [dwm](./dwm)
         + [st](./st)
         + [crontab](./crontab)
+        + [system-services)(./system-services)
         + [dotfiles](./dotfiles)
     * Optional
         + [auto-mirror-rank](./auto-mirror-rank)

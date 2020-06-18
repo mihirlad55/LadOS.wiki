@@ -43,6 +43,7 @@ The main **bootloade**r for the system.
 - **dwm**: A window manager. My patched version of dwm.
 - **st**: A terminal emulator. My patched version of st.
 - **crontab**: Cronie with additional configuration added
+- **system-services**: Enable particular systemd system-level services
 - **dotfiles**: My dotfiles and configuration files
 
 
