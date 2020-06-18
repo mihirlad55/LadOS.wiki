@@ -1,6 +1,8 @@
 ## The Feature
 This feature installs a collection of custom user-level systemd services.
 The following services are provided:
+- **autorandr.service**: Automatically loads first detected screen layout
+profile on startup.
 - **battery-check-notify.service**: Monitors battery changes such as low
 battery, battery full, and charger connected, and sends notifications to the
 user.
